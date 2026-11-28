@@ -3,12 +3,12 @@ __pycache__/
 *.py[cod]
 
 # Organizer data and answer-bearing practice maps
-/data/*.csv
-/maps/map_*.json
-/maps/map_*/
+/data/
+/maps/
 
 # Per-run traces may reveal map deductions and locations
 /trace*.log
 
 # Map-specific report can reveal the file estimate
 /ml_report.md
+/roc.png
